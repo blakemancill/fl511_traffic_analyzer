@@ -21,6 +21,6 @@ THRESHOLDS = {
 }
 
 # Scheduling
-TARGET_TIMES = [(14, 0), (23, 0), (20, 0)]
+TARGET_TIMES = [(14, 0), (23, 0)]
 TOLERANCE_MINUTES = 5
 COOLDOWN_MINUTES = 15 
